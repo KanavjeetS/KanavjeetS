@@ -65,19 +65,38 @@ def test_every_local_asset_exists_and_parses():
         ET.parse(path)  # well-formed XML
 
 
-def test_every_card_has_a_twin_and_reduced_motion():
-    assets = ROOT / "assets"
-    for dark in assets.glob("*-dark.svg"):
-        light = assets / dark.name.replace("-dark.svg", "-light.svg")
-        assert light.exists(), light.name
-        for f in (dark, light):
-            assert "prefers-reduced-motion" in f.read_text(encoding="utf-8"), f.name
+def test_animated_cards_respect_reduced_motion():
+    for f in (ROOT / "assets").glob("*.svg"):
+        body = f.read_text(encoding="utf-8")
+        if "animation" in body:
+            assert "prefers-reduced-motion" in body, f.name
+
+
+def test_assets_are_exactly_what_the_generators_make():
+    import build_assets
+    expected = set(build_assets.build()) | {"stats.svg"}
+    assert {f.name for f in (ROOT / "assets").glob("*.svg")} == expected
+
+
+def test_stats_card_renders_from_a_snapshot():
+    import build_stats
+    data = {"repos": 3, "commits": 1234, "prs_merged": 56, "updated": "2026-01-01",
+            "languages": {"Python": 700, "TypeScript": 200, "Makefile": 999, "CSS": 50, "HTML": 30, "Shell": 10, "Go": 5, "Rust": 5}}
+    mix = build_stats.shares(data["languages"])
+    assert mix[0][0] == "Python" and "Makefile" not in dict(mix) and mix[-1][0] == "Other"
+    assert abs(sum(s for _, s in mix) - 1) < 1e-9
+    svg = build_stats.render(data)
+    ET.fromstring(svg)
+    assert "1,234" in svg and "prefers-reduced-motion" in svg
 
 
 def test_no_unverified_claims():
     # Claims that were removed after review must not come back without a source.
-    for phrase in ("Procedia", "93.1", "84.5", "Spec-to-PR", "DoubleDQFormer", "open to work"):
+    for phrase in ("Procedia", "93.1", "84.5", "Spec-to-PR", "DoubleDQFormer", "open to work", "MahaKumbh", "200+ teachers"):
         assert phrase.lower() not in README.lower(), phrase
+        for f in (ROOT / "assets").glob("*.svg"):
+            words = " ".join(re.findall(r"<(?:text|title)[^>]*>([^<]*)<", f.read_text(encoding="utf-8")))
+            assert phrase.lower() not in words.lower(), (phrase, f.name)
 
 
 def test_images_have_alt_text():

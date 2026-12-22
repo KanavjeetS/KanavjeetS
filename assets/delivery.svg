@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="How I ship AI to a client: Discover: Work with the client, Map data + systems, Scope the PoC; Build: FastAPI · LangGraph, RAG with citations, MCP tools · voice; Eval Gate: Held-out test sets, Calibration + CIs, Refuse when unsure; Human Review: Advisory where risky, Approve or reject, Hash-chained audit; Ship: AWS EC2 · ECS, RDS · ElastiCache, Terraform · runbook">
+<title>How I ship AI to a client: Discover: Work with the client, Map data + systems, Scope the PoC; Build: FastAPI · LangGraph, RAG with citations, MCP tools · voice; Eval Gate: Held-out test sets, Calibration + CIs, Refuse when unsure; Human Review: Advisory where risky, Approve or reject, Hash-chained audit; Ship: AWS EC2 · ECS, RDS · ElastiCache, Terraform · runbook</title>
+<style>.fl{stroke-dasharray:6 8;animation:f 1.2s linear infinite}@keyframes f{to{stroke-dashoffset:-28}}.gate{animation:g 2.2s ease-in-out infinite}@keyframes g{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="e" x1="0" x2="1"><stop offset="0.00" stop-color="#00e5ff"/><stop offset="0.50" stop-color="#ffd23f"/><stop offset="1.00" stop-color="#ff8a00"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="318" rx="22" fill="#07051a" stroke="url(#e)" stroke-width="2"/>
+<text x="32" y="46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" font-weight="900" fill="#f4f1ff" text-anchor="start" letter-spacing="3">HOW I SHIP AI TO A CLIENT</text>
+<text x="1168" y="46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#b8b0d9" text-anchor="end" >fail the gate → back to build</text>
+<rect x="32.0" y="70" width="211.2" height="220" rx="16" fill="#00e5ff" fill-opacity=".10" stroke="#00e5ff" stroke-width="1.6"/>
+<text x="50.0" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="900" fill="#00e5ff" text-anchor="start" >01</text>
+<text x="94.0" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="900" fill="#00e5ff" text-anchor="start" letter-spacing="1">DISCOVER</text>
+<circle cx="56.0" cy="152" r="4" fill="#00e5ff"/>
+<text x="70.0" y="157" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Work with the client</text>
+<circle cx="56.0" cy="194" r="4" fill="#00e5ff"/>
+<text x="70.0" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Map data + systems</text>
+<circle cx="56.0" cy="236" r="4" fill="#00e5ff"/>
+<text x="70.0" y="241" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Scope the PoC</text>
+<path class="fl" d="M245.2,180 h16" stroke="#f4f1ff" stroke-width="2.5"/>
+<rect x="263.2" y="70" width="211.2" height="220" rx="16" fill="#ff2bd6" fill-opacity=".10" stroke="#ff2bd6" stroke-width="1.6"/>
+<text x="281.2" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="900" fill="#ff2bd6" text-anchor="start" >02</text>
+<text x="325.2" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="900" fill="#ff2bd6" text-anchor="start" letter-spacing="1">BUILD</text>
+<circle cx="287.2" cy="152" r="4" fill="#ff2bd6"/>
+<text x="301.2" y="157" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >FastAPI · LangGraph</text>
+<circle cx="287.2" cy="194" r="4" fill="#ff2bd6"/>
+<text x="301.2" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >RAG with citations</text>
+<circle cx="287.2" cy="236" r="4" fill="#ff2bd6"/>
+<text x="301.2" y="241" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >MCP tools · voice</text>
+<path class="fl" d="M476.4,180 h16" stroke="#f4f1ff" stroke-width="2.5"/>
+<rect x="494.4" y="70" width="211.2" height="220" rx="16" fill="#ffd23f" fill-opacity=".10" stroke="#ffd23f" stroke-width="1.6"/>
+<rect class="gate" x="494.4" y="70" width="211.2" height="220" rx="16" fill="none" stroke="#ffd23f" stroke-width="4"/>
+<text x="512.4" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="900" fill="#ffd23f" text-anchor="start" >03</text>
+<text x="556.4" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="900" fill="#ffd23f" text-anchor="start" letter-spacing="1">EVAL GATE</text>
+<circle cx="518.4" cy="152" r="4" fill="#ffd23f"/>
+<text x="532.4" y="157" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Held-out test sets</text>
+<circle cx="518.4" cy="194" r="4" fill="#ffd23f"/>
+<text x="532.4" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Calibration + CIs</text>
+<circle cx="518.4" cy="236" r="4" fill="#ffd23f"/>
+<text x="532.4" y="241" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Refuse when unsure</text>
+<path class="fl" d="M707.6,180 h16" stroke="#f4f1ff" stroke-width="2.5"/>
+<rect x="725.6" y="70" width="211.2" height="220" rx="16" fill="#a3ff12" fill-opacity=".10" stroke="#a3ff12" stroke-width="1.6"/>
+<text x="743.6" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="900" fill="#a3ff12" text-anchor="start" >04</text>
+<text x="787.6" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="900" fill="#a3ff12" text-anchor="start" letter-spacing="1">HUMAN REVIEW</text>
+<circle cx="749.6" cy="152" r="4" fill="#a3ff12"/>
+<text x="763.6" y="157" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Advisory where risky</text>
+<circle cx="749.6" cy="194" r="4" fill="#a3ff12"/>
+<text x="763.6" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Approve or reject</text>
+<circle cx="749.6" cy="236" r="4" fill="#a3ff12"/>
+<text x="763.6" y="241" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Hash-chained audit</text>
+<path class="fl" d="M938.8,180 h16" stroke="#f4f1ff" stroke-width="2.5"/>
+<rect x="956.8" y="70" width="211.2" height="220" rx="16" fill="#ff8a00" fill-opacity=".10" stroke="#ff8a00" stroke-width="1.6"/>
+<text x="974.8" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="900" fill="#ff8a00" text-anchor="start" >05</text>
+<text x="1018.8" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="900" fill="#ff8a00" text-anchor="start" letter-spacing="1">SHIP</text>
+<circle cx="980.8" cy="152" r="4" fill="#ff8a00"/>
+<text x="994.8" y="157" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >AWS EC2 · ECS</text>
+<circle cx="980.8" cy="194" r="4" fill="#ff8a00"/>
+<text x="994.8" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >RDS · ElastiCache</text>
+<circle cx="980.8" cy="236" r="4" fill="#ff8a00"/>
+<text x="994.8" y="241" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f1ff" text-anchor="start" >Terraform · runbook</text>
+</svg>
