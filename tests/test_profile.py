@@ -92,7 +92,8 @@ def test_stats_card_renders_from_a_snapshot():
 
 def test_no_unverified_claims():
     # Claims that were removed after review must not come back without a source.
-    for phrase in ("Procedia", "93.1", "84.5", "Spec-to-PR", "DoubleDQFormer", "open to work", "MahaKumbh", "200+ teachers"):
+    # (Procedia and MahaKumbh were confirmed by Kanav on 22 Dec 2026; the Procedia F1 figure was not.)
+    for phrase in ("93.1", "84.5", "96.4", "Spec-to-PR", "DoubleDQFormer", "open to work", "200+ teachers"):
         assert phrase.lower() not in README.lower(), phrase
         for f in (ROOT / "assets").glob("*.svg"):
             words = " ".join(re.findall(r"<(?:text|title)[^>]*>([^<]*)<", f.read_text(encoding="utf-8")))

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="131" height="30" viewBox="0 0 131 30" role="img" aria-label="Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="30" viewBox="0 0 138 30" role="img" aria-label="Portfolio">
 <title>Portfolio</title>
 <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="131" height="30" rx="5" fill="#7c3aed"/>
-<rect width="131" height="15.0" rx="5" fill="#fff" fill-opacity=".10"/>
+<rect width="138" height="30" rx="5" fill="#7c3aed"/>
+<rect width="138" height="15.0" rx="5" fill="#fff" fill-opacity=".10"/>
 <path transform="translate(11.0,7.0) scale(0.6667)" d="m12 1.608 12 20.784H0Z" fill="#fff"/>
 <text x="43" y="19.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="800" fill="#fff" text-anchor="start" letter-spacing="1.2">PORTFOLIO</text>
 </svg>
