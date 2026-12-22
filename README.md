@@ -1,33 +1,180 @@
-# Kanav Jeet Singh
+<!--
+  Profile README for github.com/KanavjeetS.
+  Every card in ./assets is generated: scripts/build_assets.py draws the cinematic cards, and
+  scripts/build_stats.py redraws assets/stats.svg every day. Edit the tables in those scripts, never the SVGs.
+  scripts/update_recent.py refreshes the "Recently shipped" block every day; don't hand-edit it.
 
-**AI Engineer · Forward-deployed AI, LLM agents, real-time voice AI, and evaluation**
+  HONESTY RULES: every number links to the repo that proves it. Simulated or synthetic results say so.
+  Client work stays anonymised: industry and region only, no names, no unpublished figures.
+-->
 
-Trainee Data Scientist (Forward Deployed AI & Client Delivery) at **Tatras Data**, Delhi NCR. B.Tech in AI & ML, Amity University (2026).
+<p align="center">
+  <img alt="Kanav Jeet Singh, in a black double-breasted suit and saffron turban, in front of a neon night skyline of New Delhi. Forward-Deployed AI, Applied AI, LLM agents and evals. Tatras Data, Delhi NCR, India." src="./assets/banner.svg" width="100%">
+</p>
 
-I build AI workflows that connect to real applications: from scoping the workflow with the client and building the API to testing failure cases and handing it over. My work spans FastAPI backends, LangGraph extraction, hybrid RAG, streaming voice systems, and evaluation that says clearly what a result does and does not prove.
+<p align="center">
+  <img alt="1st prize, Smart India Hackathon 2024 · Sole technical point of contact from discovery to production · Ships on AWS EC2, ECS, RDS, ElastiCache and Terraform · 1,350+ tests in CI across 6 public repos · Springer Nature co-author" src="./assets/ticker.svg" width="85%">
+</p>
 
-[Portfolio](https://kanavjeet-portfolio-zeta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kanav-jeet-singh-45405817b) · Email: kanavjeets@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/kanav-jeet-singh-45405817b"><img alt="LinkedIn" src="./assets/connect-linkedin.svg" height="30"></a>
+  <a href="mailto:kanavjeets@gmail.com"><img alt="Email" src="./assets/connect-gmail.svg" height="30"></a>
+  <a href="https://kanavjeet-portfolio-zeta.vercel.app"><img alt="Portfolio" src="./assets/connect-portfolio.svg" height="30"></a>
+  <a href="https://doi.org/10.1007/s12065-026-01215-1"><img alt="Springer Nature paper" src="./assets/connect-paper.svg" height="30"></a>
+</p>
 
-## Start here
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=KanavjeetS&style=for-the-badge&color=00e5ff&labelColor=07051a&label=PROFILE+VIEWS">
+  <a href="https://github.com/KanavjeetS?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/KanavjeetS?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=07051a&color=ff2bd6"></a>
+  <a href="https://github.com/KanavjeetS?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/KanavjeetS?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=07051a&color=ffd23f"></a>
+</p>
 
-| Project | What to look at |
-| --- | --- |
-| [Real-Time Voice AI](https://github.com/KanavjeetS/-Real-Time-Voice-AI-Dashboard-Agent-Platform) | Bilingual (English/Hindi) phone agent on Twilio Media Streams and FastAPI: STT → LLM → TTS with barge-in and a dialogue state machine. Start with the ablation table and the intent-calibration results (ECE 0.407 → 0.116). |
-| [ELMDE: calibrated intent router](https://github.com/KanavjeetS/Equilibrium-Latent-MoE-Decision-Engine-ELMDE-) | Banking77 (77 intents) benchmark with pre-registered rules: a fine-tuned ModernBERT classifier scores 93.1% vs 84.5% for `gpt-oss-120b` on the same 915 items, with paired-bootstrap intervals. The README also reports where the research model loses. |
-| [Grounded or Not](https://github.com/KanavjeetS/Grounded-or-Not) | Policy verification for customer-support AI. Inspect the labeled refund cases, structured reports, and how abstentions and CI gates are handled. The live verifier is a review-first prototype. |
-| [Helio Solar Ops](https://github.com/KanavjeetS/helio-solar-ops) | Operator dashboard and assistant over 142,917 inverter readings: groups overlapping power drops into review cases, with cited answers and 348 rules-based answer checks. |
-| [Smart Warehouse RL](https://github.com/KanavjeetS/smart-warehouse-rl) | Research companion for the Transformer-augmented Double DQN paper. Train a checkpoint, evaluate it on separate seeds, and compare the public implementation with the paper. |
+<p align="center">
+  <img alt="Smart India Hackathon 2024, first prize" src="./assets/badge-sih.svg" height="30">
+  <a href="https://doi.org/10.1007/s12065-026-01215-1"><img alt="Springer Nature author" src="./assets/badge-springer.svg" height="30"></a>
+  <img alt="Certified AI trainer, Google DeepMind and Raspberry Pi Foundation" src="./assets/badge-trainer.svg" height="30">
+  <img alt="Ships on AWS with Terraform" src="./assets/badge-aws.svg" height="30">
+  <img alt="1,350+ tests in CI" src="./assets/badge-tests.svg" height="30">
+  <img alt="Forward-deployed AI" src="./assets/badge-fde.svg" height="30">
+</p>
 
-## Engineering focus
+<img alt="" src="./assets/divider.svg" width="100%">
 
-- **Agent workflows:** structured extraction, API integration, and review paths for uncertain outputs.
-- **Voice systems:** telephony streams, dialogue state, interruption handling, and latency instrumentation.
-- **Evaluation:** golden datasets, labeled counterexamples, calibration (ECE, Brier), paired bootstrap, regression checks in CI.
-- **Delivery:** FastAPI, Docker, PostgreSQL/pgvector, AWS, GitHub Actions.
+## About me
 
-## Publications
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
 
-- *Reinforcement Learning for Smart Warehouse Systems Using Transformer-Augmented Double Deep Q-Networks.* Evolutionary Intelligence (Springer Nature), 2026. [doi:10.1007/s12065-026-01215-1](https://doi.org/10.1007/s12065-026-01215-1)
-- *Multimodal Deep Learning for Stress Detection and Early Forecasting: Insights from Physiological and Behavioral Datasets.* Procedia Computer Science (Elsevier), 2026. [doi:10.1016/j.procs.2026.06.008](https://doi.org/10.1016/j.procs.2026.06.008)
+```python
+class KanavJeetSingh:
+    role     = "Trainee Data Scientist, FDE"
+    company  = "Tatras Data"
+    based_in = "Delhi NCR, India (IST)"
+    degree   = "B.Tech AI & ML, Amity, 2026"
 
-Part of the **Smart India Hackathon 2024** winning team (hardware track).
+    builds = [
+        "LLM agents: LangGraph + MCP",
+        "EN/HI voice agents, barge-in",
+        "RAG that cites or refuses",
+    ]
+    ships_on = ["AWS ECS", "RDS", "ElastiCache",
+                "Terraform"]
+    gate = "held-out evals + human review"
+
+    def for_clients(self):
+        return "discovery → PoC → production"
+```
+
+> *"If it isn't measured on data it has never seen, it isn't done."*
+
+</td>
+<td width="42%" valign="middle" align="center">
+<img alt="Neon pixel-art portrait of Kanav Jeet Singh" src="./assets/portrait.svg" width="340">
+</td>
+</tr>
+</table>
+
+<img alt="Achievements: first prize, Smart India Hackathon 2024; published in Springer Nature's Evolutionary Intelligence; certified AI trainer, Google DeepMind and Raspberry Pi Foundation; 2 enterprise clients delivered in Canada and Europe; 1,350+ tests in green CI across 6 public repos; study abroad at Birkbeck, London, 2024." src="./assets/trophies.svg" width="100%">
+
+## Certificates
+
+<table width="100%">
+<tr>
+<td width="33%" align="center"><img alt="Certificate of achievement: Smart India Hackathon 2024, first prize, hardware track" src="./assets/cert-1.svg" width="100%"></td>
+<td width="33%" align="center"><img alt="Certified trainer: Experience AI, Google DeepMind and Raspberry Pi Foundation, 2026" src="./assets/cert-2.svg" width="100%"></td>
+<td width="33%" align="center"><a href="https://doi.org/10.1007/s12065-026-01215-1"><img alt="Peer-reviewed paper: Evolutionary Intelligence, Springer Nature, 2026, co-author" src="./assets/cert-3.svg" width="100%"></a></td>
+</tr>
+</table>
+
+<img alt="" src="./assets/divider.svg" width="100%">
+
+## Featured work
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KanavjeetS/-Real-Time-Voice-AI-Dashboard-Agent-Platform"><img alt="Real-Time Voice AI Agent: English/Hindi calling agent with barge-in and a state machine. ECE 0.407 to 0.126, 217 tests, 87% coverage." src="./assets/project-voice.svg" width="100%"></a>
+<br><sub>Calibration error measured on a pre-registered held-out set of 80 synthetic utterances. Twilio Media Streams → FastAPI WebSocket → STT, LLM, TTS.</sub>
+<br><a href="https://github.com/KanavjeetS/-Real-Time-Voice-AI-Dashboard-Agent-Platform/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KanavjeetS/-Real-Time-Voice-AI-Dashboard-Agent-Platform/actions/workflows/ci.yml/badge.svg"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KanavjeetS/Grounded-or-Not"><img alt="Grounded-or-Not: fail-closed verifier for support-bot answers. 0 of 37 contradictions passed, 719 tests, Postgres row-level security and OIDC." src="./assets/project-grounded.svg" width="100%"></a>
+<br><sub>Offline evaluation: 0 of 37 contradicted claims let through; 42.5% of 87 synthetic held-out claims decided correctly. Unsure claims go to a person.</sub>
+<br><a href="https://github.com/KanavjeetS/Grounded-or-Not/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KanavjeetS/Grounded-or-Not/actions/workflows/ci.yml/badge.svg"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KanavjeetS/helio-solar-ops"><img alt="Helio Solar Ops: inverter fault triage on 142,917 real readings. 143 of 153 losses flagged, 200 tests, hash-chained audit ledger." src="./assets/project-helio.svg" width="100%"></a>
+<br><sub>Flagged 143 of 153 injected 20% power losses the original alerts missed (re-run after tuning), and 128 on a separate NREL site. Tests run on Linux and Windows.</sub>
+<br><a href="https://github.com/KanavjeetS/helio-solar-ops/actions/workflows/checks.yml"><img alt="CI" src="https://github.com/KanavjeetS/helio-solar-ops/actions/workflows/checks.yml/badge.svg"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KanavjeetS/VNS---Vehicle-Nervous-System"><img alt="VNS engine life: remaining useful life on NASA C-MAPSS. RMSE 13.51 on FD001, FastAPI and Docker, 96% coverage." src="./assets/project-vns.svg" width="100%"></a>
+<br><sub>Gradient boosting test RMSE 13.51 on FD001, against 21.62 for Ridge and 17.05 for a JAX 1D-CNN. 55 tests.</sub>
+<br><a href="https://github.com/KanavjeetS/VNS---Vehicle-Nervous-System/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KanavjeetS/VNS---Vehicle-Nervous-System/actions/workflows/ci.yml/badge.svg"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KanavjeetS/AI-Systems-Architect"><img alt="AI Systems Architect: two MCP servers on the official Python SDK. 127 tests, 97% coverage, Python 3.11 to 3.13." src="./assets/project-mcp.svg" width="100%"></a>
+<br><sub>Read-only repository and dependency analysis, and design-doc checks, exposed to agents as Model Context Protocol tools.</sub>
+<br><a href="https://github.com/KanavjeetS/AI-Systems-Architect/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KanavjeetS/AI-Systems-Architect/actions/workflows/ci.yml/badge.svg"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KanavjeetS/smart-warehouse-rl"><img alt="Smart Warehouse RL: Transformer Double DQN, code for my Springer paper. 5-seed benchmark, 36 tests, 98% coverage." src="./assets/project-warehouse.svg" width="100%"></a>
+<br><sub>Open companion code for the Springer Nature paper, benchmarked over 5 seeds against random, greedy and plain-DQN baselines.</sub>
+<br><a href="https://github.com/KanavjeetS/smart-warehouse-rl/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KanavjeetS/smart-warehouse-rl/actions/workflows/ci.yml/badge.svg"></a>
+</td>
+</tr>
+</table>
+
+## Client delivery (anonymised)
+
+| Client | What I did |
+|:--|:--|
+| **Enterprise, Canada** · field-service platform | Sole technical point of contact from discovery through PoC to production handoff. FastAPI, React and Android (Kotlin), LangGraph intake extraction, a retry outbox and an on-premise deployment runbook. |
+| **Industrial, Europe** · precision-dosing diagnosis | Advisory-only edge-to-cloud platform: digital twin, ONNX models, cited RAG with a refusal gate, and every recommendation approved by a person in a hash-chained audit trail. |
+
+Client code is confidential; I'm happy to walk through the architecture and decisions in an interview.
+
+<img alt="How I ship AI to a client. Discover: work with the client, map data and systems, scope the PoC. Build: FastAPI and LangGraph, RAG with citations, MCP tools and voice. Eval gate: held-out test sets, calibration and confidence intervals, refuse when unsure. Human review: advisory where risky, approve or reject, hash-chained audit. Ship: AWS EC2 and ECS, RDS and ElastiCache, Terraform and a runbook." src="./assets/delivery.svg" width="100%">
+
+<img alt="" src="./assets/divider.svg" width="100%">
+
+## Tech stack
+
+<img alt="Tech stack: Python, TypeScript, JavaScript, FastAPI, Node.js, React, Next.js, LangGraph, PyTorch, scikit-learn, NumPy, pandas, ONNX, YOLO, Hugging Face, PostgreSQL, Redis, MongoDB, Supabase, Docker, Kubernetes, Helm, Terraform, GitHub Actions, Prometheus, OpenTelemetry, Pytest, Git, Linux, Vercel, AWS, MCP, Twilio, JAX, Groq, RAG." src="./assets/stack.svg" width="100%">
+
+## GitHub at a glance
+
+<img alt="Languages and activity across public repos, redrawn every day: a language radar, language shares, commits, merged pull requests, public repos and tests in CI." src="./assets/stats.svg" width="100%">
+
+## Publications and honours
+
+- **Reinforcement Learning for Smart Warehouse Systems Using Transformer-Augmented Double Deep Q-Networks.** *Evolutionary Intelligence* (Springer Nature), 2026. Co-author. [doi:10.1007/s12065-026-01215-1](https://doi.org/10.1007/s12065-026-01215-1) · [companion code](https://github.com/KanavjeetS/smart-warehouse-rl)
+- **First prize, Smart India Hackathon 2024** (hardware track).
+- **Certified AI trainer**, Google DeepMind × Raspberry Pi Foundation Experience AI (2026).
+- **B.Tech, Artificial Intelligence and Machine Learning**, Amity University (2022 to 2026), with study abroad at Birkbeck, University of London.
+
+### Recently shipped
+
+<!-- recent:start -->
+
+- [Grounded-or-Not](https://github.com/KanavjeetS/Grounded-or-Not) · fail-closed verifier for support-bot answers · 2026-12-22
+- [helio-solar-ops](https://github.com/KanavjeetS/helio-solar-ops) · solar inverter fault triage on real plant data · 2026-12-21
+- [AI-Systems-Architect](https://github.com/KanavjeetS/AI-Systems-Architect) · Model Context Protocol servers on the official Python SDK · 2026-12-21
+- [DRISHTI](https://github.com/KanavjeetS/DRISHTI---Disaster-Responsive-Intelligent-Simulator-Tracking-Interface) · YOLO auto-labelling and review tool · 2026-12-21
+- [VNS](https://github.com/KanavjeetS/VNS---Vehicle-Nervous-System) · jet-engine remaining-useful-life prediction (NASA C-MAPSS) · 2026-12-21
+
+<!-- recent:end -->
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KanavjeetS/KanavjeetS/output/snake-dark.svg">
+  <img alt="Contribution graph drawn as a snake" src="https://raw.githubusercontent.com/KanavjeetS/KanavjeetS/output/snake-light.svg" width="100%">
+</picture>
+</p>
+
+<a href="mailto:kanavjeets@gmail.com"><img alt="Let's build. Got an AI problem that has to work for real users? I'd like to hear about it." src="./assets/footer.svg" width="100%"></a>
