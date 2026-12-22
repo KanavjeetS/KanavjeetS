@@ -9,7 +9,7 @@
 -->
 
 <p align="center">
-  <img alt="Kanav Jeet Singh. Forward-Deployed AI, Applied AI, LLM agents and evals. Tatras Data, Delhi NCR, India. A neon night skyline of New Delhi." src="./assets/banner.svg" width="100%">
+  <img alt="Kanav Jeet Singh, in a black double-breasted suit and saffron turban, in front of a neon night skyline of New Delhi. Forward-Deployed AI, Applied AI, LLM agents and evals. Tatras Data, Delhi NCR, India." src="./assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@ class KanavJeetSingh:
 
 </td>
 <td width="42%" valign="middle" align="center">
-<img alt="Portrait of Kanav Jeet Singh" src="./assets/portrait.svg" width="340">
+<img alt="Neon pixel-art portrait of Kanav Jeet Singh" src="./assets/portrait.svg" width="340">
 </td>
 </tr>
 </table>
@@ -149,7 +149,7 @@ Client code is confidential; I'm happy to walk through the architecture and deci
 
 ## GitHub at a glance
 
-<img alt="Languages and activity across public repos, redrawn every day." src="./assets/stats.svg" width="100%">
+<img alt="Languages and activity across public repos, redrawn every day: a language radar, language shares, commits, merged pull requests, public repos and tests in CI." src="./assets/stats.svg" width="100%">
 
 ## Publications and honours
 

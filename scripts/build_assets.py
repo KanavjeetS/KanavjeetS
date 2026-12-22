@@ -13,6 +13,7 @@ Facts must match README.md and the linked repos. Edit the tables below, never th
 
 from __future__ import annotations
 
+import base64
 import json
 import math
 import random
@@ -22,6 +23,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets"
 ICONS = json.loads((Path(__file__).resolve().parent / "icons.json").read_text(encoding="utf-8"))
+MEDIA = Path(__file__).resolve().parent / "media"  # fig.webp: cut-out photo; dither.png: neon pixel portrait
+
+
+def data_uri(name: str) -> str:
+    """Embed an image from scripts/media, because GitHub blocks external images inside an SVG."""
+    mime = {"webp": "image/webp", "png": "image/png", "jpg": "image/jpeg"}[name.rsplit(".", 1)[1]]
+    return f"data:{mime};base64," + base64.b64encode((MEDIA / name).read_bytes()).decode("ascii")
 
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
@@ -146,19 +154,19 @@ def skyline(base: int, w: int, rng: random.Random) -> str:
                     parts.append(f'<rect class="win" style="animation-delay:-{rng.uniform(0, 6):.1f}s" x="{wx}" y="{wy}" '
                                  f'width="5" height="6" fill="{col}" opacity=".85"/>')
         x += bw + rng.randint(2, 10)
-    g = 640  # India Gate, standing in front of the sun
+    g = 640  # India Gate
     parts.append(f'<path d="M{g - 50},{base} V{base - 150} H{g + 50} V{base} H{g + 22} V{base - 92} '
                  f'a22,26 0 0 0 -44,0 V{base} Z" fill="{sil}"/>')
     parts.append(f'<rect x="{g - 58}" y="{base - 168}" width="116" height="20" fill="{sil}"/>')
     parts.append(f'<rect x="{g - 32}" y="{base - 186}" width="64" height="20" fill="{sil}"/>')
     parts.append(f'<path d="M{g - 20},{base - 186} q20,-24 40,0 Z" fill="{sil}"/>')
-    q = 1010  # Qutub Minar: tapered tower with balconies
-    parts.append(f'<path d="M{q - 20},{base} L{q - 8},{base - 250} L{q + 8},{base - 250} L{q + 20},{base} Z" fill="{sil}"/>')
-    for yy in (base - 62, base - 118, base - 170, base - 214):
+    q = 470  # Qutub Minar: tapered tower with balconies
+    parts.append(f'<path d="M{q - 18},{base} L{q - 7},{base - 190} L{q + 7},{base - 190} L{q + 18},{base} Z" fill="{sil}"/>')
+    for yy in (base - 50, base - 95, base - 135, base - 168):
         half = 20 - (base - yy) * 0.048 + 6
         parts.append(f'<rect x="{q - half:.1f}" y="{yy}" width="{2 * half:.1f}" height="6" fill="{sil}"/>')
-    parts.append(f'<rect x="{q - 4}" y="{base - 264}" width="8" height="16" fill="{sil}"/>')
-    lt = 1125  # Lotus Temple: layered petals
+    parts.append(f'<rect x="{q - 4}" y="{base - 202}" width="8" height="14" fill="{sil}"/>')
+    lt = 250  # Lotus Temple: layered petals
     for wd, ht in ((120, 58), (90, 78), (56, 94)):
         parts.append(f'<path d="M{lt - wd / 2},{base} Q{lt - wd / 4},{base - ht} {lt},{base - ht - 6} '
                      f'Q{lt + wd / 4},{base - ht} {lt + wd / 2},{base} Z" fill="{sil}"/>')
@@ -167,10 +175,14 @@ def skyline(base: int, w: int, rng: random.Random) -> str:
 
 
 # ---------------------------------------------------------------- banner
+FIG_W, FIG_H = 276, 478  # the cut-out photo is 323x560
+FIG_X = 898
+
+
 def banner() -> str:
     w, h, base = 1200, 440, 400
     rng = random.Random(7)
-    name, nw = pixel_text(FACTS["name"], 64, 66, 9.2, "url(#pxg)")
+    name, nw = pixel_text(FACTS["name"], 64, 70, 7.6, "url(#pxg)")
     style = (
         TWINKLE
         + ".px{animation:pxin .9s ease-out both}@keyframes pxin{0%{opacity:0}100%{opacity:1}}"
@@ -183,8 +195,9 @@ def banner() -> str:
         ".blink{animation:bl 1.4s ease-in-out infinite}@keyframes bl{50%{opacity:.2}}"
         ".sun{animation:sun 6s ease-in-out infinite}@keyframes sun{50%{transform:translateY(5px)}}"
         ".name{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{opacity:.82}}"
+        ".rim{animation:rim 3.6s ease-in-out infinite}@keyframes rim{50%{opacity:.45}}"
     )
-    sx, sy, sr = 640, 380, 150
+    sx, sy, sr = 1036, 282, 186
     stripes = "".join(f'<rect x="{sx - sr}" y="{sy - 70 + i * 12}" width="{2 * sr}" height="{2 + i * 0.8:.1f}" fill="{NIGHT}"/>'
                       for i in range(1, 8))
     body = f"""<defs>
@@ -198,6 +211,9 @@ def banner() -> str:
 <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset=".5" stop-color="{CYAN}" stop-opacity=".09"/><stop offset="1" stop-color="{CYAN}" stop-opacity="0"/></linearGradient>
 <filter id="glow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="clip"><rect width="{w}" height="{h}" rx="22"/></clipPath>
+<filter id="rimf" x="-20%" y="-10%" width="140%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d"/>
+<feGaussianBlur in="d" stdDeviation="7" result="b"/><feFlood flood-color="{MAGENTA}"/><feComposite in2="b" operator="in"/></filter>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{INK}" stop-opacity="0"/><stop offset="1" stop-color="{INK}"/></linearGradient>
 </defs>
 <g clip-path="url(#clip)">
 <rect width="{w}" height="{h}" fill="url(#sky)"/>
@@ -209,14 +225,17 @@ def banner() -> str:
 <g class="sun"><circle cx="{sx}" cy="{sy}" r="{sr}" fill="url(#sunG)" opacity=".95"/>{stripes}</g>
 {skyline(base, w, rng)}
 <rect y="{base + 3}" width="{w}" height="{h - base}" fill="{INK}"/>
+<image class="rim" href="{data_uri('fig.webp')}" x="{FIG_X}" y="18" width="{FIG_W}" height="{FIG_H}" filter="url(#rimf)"/>
+<image href="{data_uri('fig.webp')}" x="{FIG_X}" y="18" width="{FIG_W}" height="{FIG_H}"/>
+<rect x="{FIG_X - 20}" y="360" width="{FIG_W + 40}" height="80" fill="url(#fade)"/>
 <rect class="scan" width="{w}" height="40" fill="url(#scanG)"/>
 <g class="name" filter="url(#glow)">{name}</g>
 <rect x="64" y="22" width="300" height="28" rx="14" fill="{INK}" fill-opacity=".6" stroke="{LIME}" stroke-opacity=".7"/>
 <circle class="blink" cx="82" cy="36" r="5" fill="{LIME}"/>
 {text(96, 41, "ONLINE · SHIPPING AI FOR CLIENTS", 12, LIME, 700, MONO, extra='letter-spacing="1"')}
-{text(66, 170, FACTS["role"], 22, CYAN, 700, MONO)}
-{text(66, 200, FACTS["where"], 17, TEXT, 500, MONO)}
-{text(1170, 427, "New Delhi · India Gate · Qutub Minar · Lotus Temple", 11, MUTED, 400, MONO, anchor="end")}
+{text(66, 158, FACTS["role"], 21, CYAN, 700, MONO)}
+{text(66, 188, FACTS["where"], 17, TEXT, 500, MONO)}
+{text(28, 427, "New Delhi · Lotus Temple · Qutub Minar · India Gate", 11, MUTED, 400, MONO)}
 </g>
 <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="22" fill="none" stroke="url(#rim)" stroke-width="2"/>"""
     label = f"Kanav Jeet Singh. {FACTS['role']}. {FACTS['where']}. A neon night skyline of New Delhi."
@@ -281,7 +300,9 @@ def portrait() -> str:
     rng = random.Random(3)
     style = (TWINKLE + ".ring{transform-origin:210px 186px;animation:rot 14s linear infinite}"
              ".ring2{transform-origin:210px 186px;animation:rot 22s linear infinite reverse}"
-             "@keyframes rot{to{transform:rotate(360deg)}}.pulse{animation:pu 3s ease-in-out infinite}@keyframes pu{50%{opacity:.55}}")
+             "@keyframes rot{to{transform:rotate(360deg)}}.pulse{animation:pu 3s ease-in-out infinite}@keyframes pu{50%{opacity:.55}}"
+             ".gl1{animation:gl 4s steps(1) infinite}@keyframes gl{0%,100%{transform:translate(0,0)}92%{transform:translate(-4px,1px)}95%{transform:translate(3px,-1px)}}"
+             ".scan{animation:sc 4s linear infinite}@keyframes sc{0%{transform:translateY(40px)}100%{transform:translateY(330px)}}")
     body = f"""<defs>
 <radialGradient id="bg"><stop offset="0" stop-color="{PLUM}"/><stop offset="1" stop-color="{INK}"/></radialGradient>
 <linearGradient id="rg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="{CYAN}"/><stop offset=".5" stop-color="{MAGENTA}"/><stop offset="1" stop-color="{ORANGE}"/></linearGradient>
@@ -293,12 +314,14 @@ def portrait() -> str:
 <circle class="ring" cx="210" cy="186" r="154" fill="none" stroke="url(#rg)" stroke-width="4" stroke-dasharray="60 18 8 18"/>
 <circle class="ring2" cx="210" cy="186" r="170" fill="none" stroke="{CYAN}" stroke-opacity=".5" stroke-width="2" stroke-dasharray="2 10"/>
 <circle class="pulse" cx="210" cy="186" r="134" fill="url(#face)" fill-opacity=".18" stroke="{MAGENTA}" stroke-opacity=".6"/>
-<g clip-path="url(#disc)" opacity=".85"><circle cx="210" cy="158" r="50" fill="url(#face)"/><ellipse cx="210" cy="306" rx="100" ry="92" fill="url(#face)"/></g>
-{text(210, 386, "KJS", 26, TEXT, 900, MONO, anchor="middle", extra='letter-spacing="6"')}
-{text(210, 408, "your photo goes here", 12, MUTED, 500, MONO, anchor="middle")}
+<g clip-path="url(#disc)"><image class="gl1" href="{data_uri('dither.png')}" x="46" y="66" width="330" height="330" style="image-rendering:pixelated" opacity=".55"/>
+<image href="{data_uri('dither.png')}" x="46" y="66" width="330" height="330" style="image-rendering:pixelated"/>
+<rect class="scan" x="46" width="330" height="26" fill="{CYAN}" fill-opacity=".10"/></g>
+{text(210, 388, "KANAV JEET SINGH", 17, TEXT, 900, MONO, anchor="middle", extra='letter-spacing="3"')}
+{text(210, 408, "Applied AI · FDE · Delhi NCR", 12, CYAN, 600, MONO, anchor="middle")}
 </g>
 <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="24" fill="none" stroke="url(#rg)" stroke-width="2"/>"""
-    return svg(w, h, "Portrait of Kanav Jeet Singh (placeholder until a photo is added)", style, body)
+    return svg(w, h, "Neon pixel-art portrait of Kanav Jeet Singh", style, body)
 
 
 # ---------------------------------------------------------------- tech stack grid

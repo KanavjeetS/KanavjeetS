@@ -65,9 +65,9 @@ def shares(langs: dict[str, int], top: int = 6) -> list[tuple[str, float]]:
 
 
 def render(data: dict) -> str:
-    w, h = 1200, 330
+    w, h = 1200, 340
     mix = shares(data["languages"])
-    style = (".arc{animation:draw 2.2s ease-out both}@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}"
+    style = (".rad{transform-origin:158px 186px;animation:rad 4s ease-in-out infinite}@keyframes rad{50%{transform:scale(1.04);fill-opacity:.32}}"
              ".bar{transform-box:fill-box;transform-origin:left;animation:grow 1.6s ease-out both}@keyframes grow{from{transform:scaleX(0)}}"
              ".tile{animation:up .8s ease-out both}@keyframes up{from{opacity:0;transform:translateY(8px)}}"
              ".pulse{animation:pu 2.4s ease-in-out infinite}@keyframes pu{50%{opacity:.45}}")
@@ -75,22 +75,27 @@ def render(data: dict) -> str:
            f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="22" fill="{INK}" stroke="url(#e)" stroke-width="2"/>',
            text(32, 46, "LANGUAGES AND ACTIVITY", 20, TEXT, 900, MONO, extra='letter-spacing="3"'),
            text(w - 32, 46, f"public repos · updated {data['updated']}", 13, MUTED, 500, MONO, anchor="end")]
-    # donut
-    cx, cy, r, sw = 160, 190, 92, 26
-    circ = 2 * math.pi * r
-    start = 0.0
-    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="{sw}"/>')
-    for i, (name, share) in enumerate(mix):
-        seg = max(share * circ - 3, 0.5)
-        out.append(f'<circle class="arc" style="--len:{seg:.1f};animation-delay:{i * .15:.2f}s" cx="{cx}" cy="{cy}" r="{r}" fill="none" '
-                   f'stroke="{COLOURS[i % 6]}" stroke-width="{sw}" stroke-dasharray="{seg:.1f} {circ:.1f}" '
-                   f'transform="rotate({start * 360 - 90:.2f} {cx} {cy})"/>')
-        start += share
-    lead, lead_share = mix[0]
-    out.append(text(cx, cy - 4, f"{lead_share * 100:.0f}%", 30, TEXT, 900, MONO, anchor="middle"))
-    out.append(text(cx, cy + 22, lead, 14, MUTED, 600, SANS, anchor="middle"))
+    # radar of the language mix, square-root scale so small languages stay visible
+    cx, cy, r = 158, 186, 80
+    n = len(mix)
+    ang = [(-90 + i * 360 / n) * math.pi / 180 for i in range(n)]
+    for ring in (0.25, 0.5, 0.75, 1.0):
+        pts = " ".join(f"{cx + r * ring * math.cos(t):.1f},{cy + r * ring * math.sin(t):.1f}" for t in ang)
+        out.append(f'<polygon points="{pts}" fill="none" stroke="#ffffff" stroke-opacity=".10"/>')
+    for t in ang:
+        out.append(f'<line x1="{cx}" y1="{cy}" x2="{cx + r * math.cos(t):.1f}" y2="{cy + r * math.sin(t):.1f}" stroke="#ffffff" stroke-opacity=".10"/>')
+    top = max(math.sqrt(v) for _, v in mix)
+    pts = [(cx + r * math.sqrt(v) / top * math.cos(t), cy + r * math.sqrt(v) / top * math.sin(t)) for (_, v), t in zip(mix, ang)]
+    poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    out.append(f'<polygon class="rad" points="{poly}" fill="{CYAN}" fill-opacity=".22" stroke="{CYAN}" stroke-width="2.5" stroke-linejoin="round"/>')
+    for i, ((x, y), t, (name, _)) in enumerate(zip(pts, ang, mix)):
+        out.append(f'<circle class="pulse" style="animation-delay:-{i * .3:.1f}s" cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="{COLOURS[i % 6]}"/>')
+        lx, ly = cx + (r + 16) * math.cos(t), cy + (r + 16) * math.sin(t) + 4
+        anchor = "middle" if abs(math.cos(t)) < 0.3 else ("start" if math.cos(t) > 0 else "end")
+        out.append(text(f"{lx:.1f}", f"{ly:.1f}", name, 11.5, MUTED, 700, SANS, anchor=anchor))
+    out.append(text(cx, 326, "share of code, square-root scale", 10.5, MUTED, 500, MONO, anchor="middle"))
     # bars
-    bx, bw = 310, 380
+    bx, bw = 330, 370
     for i, (name, share) in enumerate(mix):
         y = 92 + i * 36
         col = COLOURS[i % 6]

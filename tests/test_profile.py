@@ -102,3 +102,10 @@ def test_no_unverified_claims():
 def test_images_have_alt_text():
     for tag in re.findall(r"<img [^>]*>", README):
         assert 'alt="' in tag, tag
+
+
+def test_cards_load_nothing_from_outside():
+    # GitHub blocks external images inside an SVG, so every picture must be embedded.
+    for f in (ROOT / "assets").glob("*.svg"):
+        hrefs = re.findall(r'href="([^"]+)"', f.read_text(encoding="utf-8"))
+        assert all(h.startswith("data:image/") for h in hrefs), f.name
