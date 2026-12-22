@@ -53,13 +53,15 @@ REDUCED = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
 FACTS = {
     "name": "KANAV JEET SINGH",
     "role": "Forward-Deployed AI · Applied AI · LLM agents & evals",
+    "also": "AI researcher · creative system-design builder",
     "where": "Tatras Data · Delhi NCR, India",
     "ticker": [
-        "1st prize · Smart India Hackathon 2024",
-        "Sole technical point of contact: discovery → PoC → production",
+        "2× national hackathon winner · SIH 2024 · MahaKumbh AI 2025",
+        "2 international publications · Springer Nature · Elsevier",
+        "5 client AI projects built: discovery → PoC → production",
+        "International AI research · Eastern International University, Vietnam",
         "Ships on AWS: EC2 · ECS · RDS · ElastiCache · Terraform",
         "1,350+ tests running in CI across 6 public repos",
-        "Co-author · Springer Nature · deep reinforcement learning",
     ],
 }
 
@@ -233,8 +235,9 @@ def banner() -> str:
 <rect x="64" y="22" width="300" height="28" rx="14" fill="{INK}" fill-opacity=".6" stroke="{LIME}" stroke-opacity=".7"/>
 <circle class="blink" cx="82" cy="36" r="5" fill="{LIME}"/>
 {text(96, 41, "ONLINE · SHIPPING AI FOR CLIENTS", 12, LIME, 700, MONO, extra='letter-spacing="1"')}
-{text(66, 158, FACTS["role"], 21, CYAN, 700, MONO)}
-{text(66, 188, FACTS["where"], 17, TEXT, 500, MONO)}
+{text(66, 156, FACTS["role"], 21, CYAN, 700, MONO)}
+{text(66, 184, FACTS["also"], 17, MAGENTA, 700, MONO)}
+{text(66, 210, FACTS["where"], 16, TEXT, 500, MONO)}
 {text(28, 427, "New Delhi · Lotus Temple · Qutub Minar · India Gate", 11, MUTED, 400, MONO)}
 </g>
 <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="22" fill="none" stroke="url(#rim)" stroke-width="2"/>"""
@@ -252,12 +255,12 @@ def ticker() -> str:
                "%.2f%%{opacity:0;transform:translateY(-6px)}100%%{opacity:0}}" % (a, b, c)
              + ".caret{animation:k 1s steps(1) infinite}@keyframes k{50%{opacity:0}}"
              + "@media (prefers-reduced-motion:reduce){.l0{opacity:1}}")
-    cols = [GOLD, CYAN, ORANGE, LIME, MAGENTA]
+    cols = [GOLD, ORANGE, CYAN, MAGENTA, LIME, VIOLET]
     body = [f"<defs>{edge('e', CYAN, MAGENTA, ORANGE)}</defs>",
             f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="12" fill="{INK}" stroke="url(#e)" stroke-width="2"/>',
             text(22, 32, "›_", 18, LIME, 800, MONO)]
     for i, s in enumerate(lines):
-        body.append(f'<g class="l l{i}" style="animation-delay:{i * per:.1f}s">{text(56, 32, s, 17, cols[i % 5], 700, MONO)}</g>')
+        body.append(f'<g class="l l{i}" style="animation-delay:{i * per:.1f}s">{text(56, 32, s, 17, cols[i % len(cols)], 700, MONO)}</g>')
     body.append(f'<rect class="caret" x="{w - 32}" y="16" width="10" height="19" fill="{LIME}"/>')
     return svg(w, h, " · ".join(lines), style, "\n".join(body))
 
@@ -266,7 +269,7 @@ def ticker() -> str:
 def badge(label: str, color: str, slug: str | None = None, glyph: str | None = None) -> str:
     h = 30
     lw = 30 if (slug or glyph) else 0
-    w = int(lw + text_width(label.upper(), 11.5) * 1.18 + 26)
+    w = int(lw + text_width(label.upper(), 11.5) * 1.25 + 28)
     body = [f'<rect width="{w}" height="{h}" rx="5" fill="{color}"/>',
             f'<rect width="{w}" height="{h / 2}" rx="5" fill="#fff" fill-opacity=".10"/>']
     if slug:
@@ -285,12 +288,13 @@ CONNECT = {  # key: (label, colour, simple-icons slug, glyph when no logo exists
 }
 
 SHOWOFF = {  # static achievement badges; each one is backed in README.md
-    "sih": ("SIH 2024 · 1st prize", "#e11d48", None, "★"),
-    "springer": ("Springer Nature author", "#ea580c", None, "§"),
+    "hackathons": ("2× national hackathon winner", "#e11d48", None, "★"),
+    "papers": ("2 international papers", "#ea580c", None, "§"),
+    "clients": ("5 client AI projects", "#0e7490", None, "◆"),
+    "research": ("AI researcher · Vietnam", "#9333ea", None, "✦"),
     "trainer": ("Certified AI trainer", "#16a34a", "raspberrypi", None),
     "aws": ("AWS + Terraform", "#d97706", "terraform", None),
     "tests": ("1,350+ tests in CI", "#0891b2", "githubactions", None),
-    "fde": ("Forward-deployed AI", "#7c3aed", None, "◆"),
 }
 
 
@@ -379,12 +383,14 @@ def stack_grid() -> str:
 
 # ---------------------------------------------------------------- achievements shelf
 TROPHIES = [
-    ("1ST PRIZE", "Smart India Hackathon", "2024 · hardware track", GOLD),
-    ("PUBLISHED", "Springer Nature", "Evolutionary Intelligence", ORANGE),
-    ("CERTIFIED", "AI Trainer", "DeepMind × Raspberry Pi", LIME),
-    ("DELIVERED", "2 Enterprise Clients", "Canada · Europe", CYAN),
-    ("1,350+ TESTS", "Green CI", "across 6 public repos", MAGENTA),
-    ("ABROAD", "Birkbeck, London", "study abroad · 2024", VIOLET),
+    ("1ST PRIZE", "Smart India Hackathon", "national · 2024 · hardware", GOLD),
+    ("WINNER", "MahaKumbh AI Challenge", "national · 2025", CORAL),
+    ("PUBLISHED", "Springer Nature", "Evolutionary Intelligence · 2026", ORANGE),
+    ("PUBLISHED", "Elsevier", "Procedia Computer Science · 2026", CYAN),
+    ("RESEARCHER", "AI Research, Vietnam", "Eastern Intl. University · 2025", VIOLET),
+    ("CERTIFIED", "AI Trainer", "Google DeepMind × Raspberry Pi", LIME),
+    ("BUILT", "5 Client AI Projects", "discovery → production", MAGENTA),
+    ("ABROAD", "Birkbeck, London", "study abroad · 2024", GOLD),
 ]
 
 
@@ -398,8 +404,10 @@ def trophy_icon(cx: float, cy: float, col: str) -> str:
 
 
 def trophies() -> str:
-    w, h, n, gap = 1200, 270, len(TROPHIES), 14
-    cw = (w - 64 - (n - 1) * gap) / n
+    cols, gap, ch = 4, 14, 176
+    rows = math.ceil(len(TROPHIES) / cols)
+    w, h = 1200, 64 + rows * (ch + gap) + 12
+    cw = (w - 64 - (cols - 1) * gap) / cols
     style = (".sh{animation:sh 4s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-140px)}60%,100%{transform:translateX(260px)}}"
              ".bob{animation:bob 3.5s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}")
     out = [f'<defs>{edge("e", GOLD, MAGENTA, CYAN)}<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
@@ -408,24 +416,29 @@ def trophies() -> str:
            text(32, 44, "ACHIEVEMENTS", 20, TEXT, 900, MONO, extra='letter-spacing="3"'),
            text(w - 32, 44, "each one is on record", 13, MUTED, 500, MONO, anchor="end")]
     for i, (rank, title, sub, col) in enumerate(TROPHIES):
-        x, mid = 32 + i * (cw + gap), 32 + i * (cw + gap) + cw / 2
-        out.append(f'<clipPath id="cl{i}"><rect x="{x:.1f}" y="64" width="{cw:.1f}" height="180" rx="16"/></clipPath>')
-        out.append(f'<g clip-path="url(#cl{i})"><rect x="{x:.1f}" y="64" width="{cw:.1f}" height="180" fill="{col}" fill-opacity=".10"/>'
-                   f'<rect class="sh" style="animation-delay:{i * .5:.1f}s" x="{x:.1f}" y="64" width="90" height="180" fill="url(#shine)"/></g>')
-        out.append(f'<rect x="{x:.1f}" y="64" width="{cw:.1f}" height="180" rx="16" fill="none" stroke="{col}" stroke-opacity=".7" stroke-width="1.5"/>')
-        out.append(f'<g class="bob" style="animation-delay:-{i * .4:.1f}s">{trophy_icon(mid, 120, col)}</g>')
-        out.append(text(f"{mid:.1f}", 178, rank, 13, col, 900, MONO, anchor="middle", extra='letter-spacing="1"'))
-        out.append(text(f"{mid:.1f}", 202, title, 15, TEXT, 800, SANS, anchor="middle"))
-        out.append(text(f"{mid:.1f}", 224, sub, 11.5, MUTED, 500, SANS, anchor="middle"))
+        r, c = divmod(i, cols)
+        x, y = 32 + c * (cw + gap), 64 + r * (ch + gap)
+        mid = x + cw / 2
+        out.append(f'<clipPath id="cl{i}"><rect x="{x:.1f}" y="{y}" width="{cw:.1f}" height="{ch}" rx="16"/></clipPath>')
+        out.append(f'<g clip-path="url(#cl{i})"><rect x="{x:.1f}" y="{y}" width="{cw:.1f}" height="{ch}" fill="{col}" fill-opacity=".10"/>'
+                   f'<rect class="sh" style="animation-delay:{i * .5:.1f}s" x="{x:.1f}" y="{y}" width="90" height="{ch}" fill="url(#shine)"/></g>')
+        out.append(f'<rect x="{x:.1f}" y="{y}" width="{cw:.1f}" height="{ch}" rx="16" fill="none" stroke="{col}" stroke-opacity=".7" stroke-width="1.5"/>')
+        out.append(f'<g class="bob" style="animation-delay:-{i * .4:.1f}s">{trophy_icon(mid, y + 56, col)}</g>')
+        out.append(text(f"{mid:.1f}", y + 114, rank, 13, col, 900, MONO, anchor="middle", extra='letter-spacing="1"'))
+        out.append(text(f"{mid:.1f}", y + 140, title, 17, TEXT, 800, SANS, anchor="middle"))
+        out.append(text(f"{mid:.1f}", y + 162, sub, 12.5, MUTED, 500, SANS, anchor="middle"))
     label = "Achievements: " + "; ".join(f"{r.title()}, {t}, {s}" for r, t, s, _ in TROPHIES)
     return svg(w, h, label, style, "\n".join(out))
 
 
 # ---------------------------------------------------------------- certificates
 CERTS = [
-    ("CERTIFICATE OF ACHIEVEMENT", "Smart India Hackathon", ["First prize, 2024", "Hardware track"], "Smart India Hackathon 2024", GOLD),
-    ("CERTIFIED TRAINER", "Experience AI", ["Google DeepMind ×", "Raspberry Pi Foundation · 2026"], "Raspberry Pi Foundation", LIME),
+    ("CERTIFICATE OF ACHIEVEMENT", "Smart India Hackathon", ["First prize, 2024", "National level · hardware track"], "Smart India Hackathon 2024", GOLD),
+    ("NATIONAL HACKATHON WINNER", "MahaKumbh AI Challenge", ["Winner, 2025", "National-level AI hackathon"], "MahaKumbh AI Challenge 2025", CORAL),
     ("PEER-REVIEWED PAPER", "Evolutionary Intelligence", ["Springer Nature · 2026", "Co-author, deep RL"], "doi:10.1007/s12065-026-01215-1", ORANGE),
+    ("PEER-REVIEWED PAPER", "Procedia Computer Science", ["Elsevier · 2026", "Stress detection with deep learning"], "Elsevier", CYAN),
+    ("INTERNATIONAL AI RESEARCH", "Eastern Intl. University", ["AI research · multi-agent RL", "Vietnam · 2025"], "Thu Dau Mot, Vietnam", VIOLET),
+    ("CERTIFIED TRAINER", "Experience AI", ["Google DeepMind ×", "Raspberry Pi Foundation · 2026"], "Raspberry Pi Foundation", LIME),
 ]
 
 

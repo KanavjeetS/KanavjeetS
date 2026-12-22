@@ -9,11 +9,11 @@
 -->
 
 <p align="center">
-  <img alt="Kanav Jeet Singh, in a black double-breasted suit and saffron turban, in front of a neon night skyline of New Delhi. Forward-Deployed AI, Applied AI, LLM agents and evals. Tatras Data, Delhi NCR, India." src="./assets/banner.svg" width="100%">
+  <img alt="Kanav Jeet Singh, in a black double-breasted suit and saffron turban, in front of a neon night skyline of New Delhi. Forward-Deployed AI, Applied AI, LLM agents and evals. AI researcher and creative system-design builder. Tatras Data, Delhi NCR, India." src="./assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
-  <img alt="1st prize, Smart India Hackathon 2024 · Sole technical point of contact from discovery to production · Ships on AWS EC2, ECS, RDS, ElastiCache and Terraform · 1,350+ tests in CI across 6 public repos · Springer Nature co-author" src="./assets/ticker.svg" width="85%">
+  <img alt="2× national hackathon winner: Smart India Hackathon 2024 and MahaKumbh AI Challenge 2025 · 2 international publications: Springer Nature and Elsevier · 5 client AI projects built, discovery to production · International AI research at Eastern International University, Vietnam · Ships on AWS EC2, ECS, RDS, ElastiCache and Terraform · 1,350+ tests in CI across 6 public repos" src="./assets/ticker.svg" width="85%">
 </p>
 
 <p align="center">
@@ -30,12 +30,13 @@
 </p>
 
 <p align="center">
-  <img alt="Smart India Hackathon 2024, first prize" src="./assets/badge-sih.svg" height="30">
-  <a href="https://doi.org/10.1007/s12065-026-01215-1"><img alt="Springer Nature author" src="./assets/badge-springer.svg" height="30"></a>
+  <img alt="2× national hackathon winner" src="./assets/badge-hackathons.svg" height="30">
+  <a href="#publications-and-honours"><img alt="2 international papers" src="./assets/badge-papers.svg" height="30"></a>
+  <img alt="5 client AI projects" src="./assets/badge-clients.svg" height="30">
+  <img alt="AI researcher, Vietnam" src="./assets/badge-research.svg" height="30">
   <img alt="Certified AI trainer, Google DeepMind and Raspberry Pi Foundation" src="./assets/badge-trainer.svg" height="30">
   <img alt="Ships on AWS with Terraform" src="./assets/badge-aws.svg" height="30">
   <img alt="1,350+ tests in CI" src="./assets/badge-tests.svg" height="30">
-  <img alt="Forward-deployed AI" src="./assets/badge-fde.svg" height="30">
 </p>
 
 <img alt="" src="./assets/divider.svg" width="100%">
@@ -52,6 +53,8 @@ class KanavJeetSingh:
     company  = "Tatras Data"
     based_in = "Delhi NCR, India (IST)"
     degree   = "B.Tech AI & ML, Amity, 2026"
+    research = "AI research, EIU Vietnam, 2025"
+    also     = "creative system-design builder"
 
     builds = [
         "LLM agents: LangGraph + MCP",
@@ -63,7 +66,7 @@ class KanavJeetSingh:
     gate = "held-out evals + human review"
 
     def for_clients(self):
-        return "discovery → PoC → production"
+        return "5 projects: discovery → production"
 ```
 
 > *"If it isn't measured on data it has never seen, it isn't done."*
@@ -75,15 +78,20 @@ class KanavJeetSingh:
 </tr>
 </table>
 
-<img alt="Achievements: first prize, Smart India Hackathon 2024; published in Springer Nature's Evolutionary Intelligence; certified AI trainer, Google DeepMind and Raspberry Pi Foundation; 2 enterprise clients delivered in Canada and Europe; 1,350+ tests in green CI across 6 public repos; study abroad at Birkbeck, London, 2024." src="./assets/trophies.svg" width="100%">
+<img alt="Achievements: first prize, Smart India Hackathon 2024 (national, hardware track); winner, MahaKumbh AI Challenge 2025 (national); published in Springer Nature's Evolutionary Intelligence, 2026; published in Elsevier's Procedia Computer Science, 2026; international AI research at Eastern International University, Vietnam, 2025; certified AI trainer, Google DeepMind and Raspberry Pi Foundation; 5 client AI projects built; study abroad at Birkbeck, London, 2024." src="./assets/trophies.svg" width="100%">
 
 ## Certificates
 
 <table width="100%">
 <tr>
-<td width="33%" align="center"><img alt="Certificate of achievement: Smart India Hackathon 2024, first prize, hardware track" src="./assets/cert-1.svg" width="100%"></td>
-<td width="33%" align="center"><img alt="Certified trainer: Experience AI, Google DeepMind and Raspberry Pi Foundation, 2026" src="./assets/cert-2.svg" width="100%"></td>
+<td width="33%" align="center"><img alt="Certificate of achievement: Smart India Hackathon 2024, first prize, national level, hardware track" src="./assets/cert-1.svg" width="100%"></td>
+<td width="33%" align="center"><img alt="National hackathon winner: MahaKumbh AI Challenge 2025" src="./assets/cert-2.svg" width="100%"></td>
 <td width="33%" align="center"><a href="https://doi.org/10.1007/s12065-026-01215-1"><img alt="Peer-reviewed paper: Evolutionary Intelligence, Springer Nature, 2026, co-author" src="./assets/cert-3.svg" width="100%"></a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img alt="Peer-reviewed paper: Procedia Computer Science, Elsevier, 2026, stress detection with deep learning" src="./assets/cert-4.svg" width="100%"></td>
+<td width="33%" align="center"><img alt="International AI research: Eastern International University, Vietnam, 2025, multi-agent reinforcement learning" src="./assets/cert-5.svg" width="100%"></td>
+<td width="33%" align="center"><img alt="Certified trainer: Experience AI, Google DeepMind and Raspberry Pi Foundation, 2026" src="./assets/cert-6.svg" width="100%"></td>
 </tr>
 </table>
 
@@ -132,6 +140,8 @@ class KanavJeetSingh:
 
 ## Client delivery (anonymised)
 
+I've built 5 client AI projects, from discovery to production. Two of them:
+
 | Client | What I did |
 |:--|:--|
 | **Enterprise, Canada** · field-service platform | Sole technical point of contact from discovery through PoC to production handoff. FastAPI, React and Android (Kotlin), LangGraph intake extraction, a retry outbox and an on-premise deployment runbook. |
@@ -154,7 +164,10 @@ Client code is confidential; I'm happy to walk through the architecture and deci
 ## Publications and honours
 
 - **Reinforcement Learning for Smart Warehouse Systems Using Transformer-Augmented Double Deep Q-Networks.** *Evolutionary Intelligence* (Springer Nature), 2026. Co-author. [doi:10.1007/s12065-026-01215-1](https://doi.org/10.1007/s12065-026-01215-1) · [companion code](https://github.com/KanavjeetS/smart-warehouse-rl)
-- **First prize, Smart India Hackathon 2024** (hardware track).
+- **Stress detection with deep learning** (Attention-LSTM, TCN and XGBoost, explained with SHAP). *Procedia Computer Science* (Elsevier), 2026.
+- **First prize, Smart India Hackathon 2024** (national level, hardware track).
+- **Winner, MahaKumbh AI Challenge 2025** (national level).
+- **International AI research**, Eastern International University, Vietnam (2025): multi-agent reinforcement learning.
 - **Certified AI trainer**, Google DeepMind × Raspberry Pi Foundation Experience AI (2026).
 - **B.Tech, Artificial Intelligence and Machine Learning**, Amity University (2022 to 2026), with study abroad at Birkbeck, University of London.
 
