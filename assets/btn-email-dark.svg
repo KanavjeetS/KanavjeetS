@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="36" viewBox="0 0 107 36" role="img" aria-label="Email me">
+<title>Email me</title>
+<style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".75" y=".75" width="105.5" height="34.5" rx="18" fill="#22d3ee" stroke="#22d3ee" stroke-opacity="1" stroke-width="1.5"/><circle cx="18" cy="18" r="4" fill="#0a0f1e"/><text x="30" y="23" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#0a0f1e" text-anchor="start" >Email me</text>
+</svg>

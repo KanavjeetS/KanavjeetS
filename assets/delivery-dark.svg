@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Delivery loop. 01  DISCOVER: Work with the client, Map data and systems, Define success, Scope the PoC. 02  BUILD: FastAPI services, LangGraph agents, RAG with citations, MCP tools, voice. 03  EVAL GATE: Held-out test sets, Calibration: ECE, Brier, Baselines + CIs, Refuse when unsure. 04  HUMAN REVIEW: Advisory where risky, Approve / reject queue, Hash-chained audit log, Escalation path. 05  SHIP &amp; HAND OFF: AWS EC2 + ECS, RDS, ElastiCache, Terraform-provisioned, Runbook + tests.">
+<title>Delivery loop. 01  DISCOVER: Work with the client, Map data and systems, Define success, Scope the PoC. 02  BUILD: FastAPI services, LangGraph agents, RAG with citations, MCP tools, voice. 03  EVAL GATE: Held-out test sets, Calibration: ECE, Brier, Baselines + CIs, Refuse when unsure. 04  HUMAN REVIEW: Advisory where risky, Approve / reject queue, Hash-chained audit log, Escalation path. 05  SHIP &amp; HAND OFF: AWS EC2 + ECS, RDS, ElastiCache, Terraform-provisioned, Runbook + tests.</title>
+<style>.flow{stroke-dasharray:6 8;animation:fl 1.4s linear infinite}@keyframes fl{to{stroke-dashoffset:-28}}.gate{animation:g 2.4s ease-in-out infinite}@keyframes g{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".75" y=".75" width="1198.5" height="398.5" rx="18" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="36" y="48" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#e6edf3" text-anchor="start" >How I take an AI system from a client&#x27;s problem to production</text>
+<text x="1164" y="48" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end" >repeatable on every engagement</text>
+<rect x="24.0" y="84" width="216.0" height="262" rx="14" fill="#0a0f1e" fill-opacity=".55" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="24.0" y="84" width="216.0" height="44" rx="14" fill="#22d3ee" fill-opacity=".14"/>
+<text x="40.0" y="112" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="800" fill="#22d3ee" text-anchor="start" letter-spacing=".4">01  DISCOVER</text>
+<circle cx="44.0" cy="165" r="3.5" fill="#22d3ee"/>
+<text x="56.0" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Work with the client</text>
+<circle cx="44.0" cy="217" r="3.5" fill="#22d3ee"/>
+<text x="56.0" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Map data and systems</text>
+<circle cx="44.0" cy="269" r="3.5" fill="#22d3ee"/>
+<text x="56.0" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Define success</text>
+<circle cx="44.0" cy="321" r="3.5" fill="#22d3ee"/>
+<text x="56.0" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Scope the PoC</text>
+<path class="flow" d="M241.0,215 h16" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="258.0" y="84" width="216.0" height="262" rx="14" fill="#0a0f1e" fill-opacity=".55" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="258.0" y="84" width="216.0" height="44" rx="14" fill="#22d3ee" fill-opacity=".14"/>
+<text x="274.0" y="112" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="800" fill="#22d3ee" text-anchor="start" letter-spacing=".4">02  BUILD</text>
+<circle cx="278.0" cy="165" r="3.5" fill="#22d3ee"/>
+<text x="290.0" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >FastAPI services</text>
+<circle cx="278.0" cy="217" r="3.5" fill="#22d3ee"/>
+<text x="290.0" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >LangGraph agents</text>
+<circle cx="278.0" cy="269" r="3.5" fill="#22d3ee"/>
+<text x="290.0" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >RAG with citations</text>
+<circle cx="278.0" cy="321" r="3.5" fill="#22d3ee"/>
+<text x="290.0" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >MCP tools, voice</text>
+<path class="flow" d="M475.0,215 h16" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="492.0" y="84" width="216.0" height="262" rx="14" fill="#0a0f1e" fill-opacity=".55" stroke="#fbbf24" stroke-opacity=".7" stroke-width="1.5"/>
+<rect class="gate" x="492.0" y="84" width="216.0" height="262" rx="14" fill="none" stroke="#fbbf24" stroke-width="3"/>
+<rect x="492.0" y="84" width="216.0" height="44" rx="14" fill="#fbbf24" fill-opacity=".14"/>
+<text x="508.0" y="112" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="800" fill="#fbbf24" text-anchor="start" letter-spacing=".4">03  EVAL GATE</text>
+<circle cx="512.0" cy="165" r="3.5" fill="#fbbf24"/>
+<text x="524.0" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Held-out test sets</text>
+<circle cx="512.0" cy="217" r="3.5" fill="#fbbf24"/>
+<text x="524.0" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Calibration: ECE, Brier</text>
+<circle cx="512.0" cy="269" r="3.5" fill="#fbbf24"/>
+<text x="524.0" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Baselines + CIs</text>
+<circle cx="512.0" cy="321" r="3.5" fill="#fbbf24"/>
+<text x="524.0" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Refuse when unsure</text>
+<path class="flow" d="M709.0,215 h16" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="726.0" y="84" width="216.0" height="262" rx="14" fill="#0a0f1e" fill-opacity=".55" stroke="#818cf8" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="726.0" y="84" width="216.0" height="44" rx="14" fill="#818cf8" fill-opacity=".14"/>
+<text x="742.0" y="112" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing=".4">04  HUMAN REVIEW</text>
+<circle cx="746.0" cy="165" r="3.5" fill="#818cf8"/>
+<text x="758.0" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Advisory where risky</text>
+<circle cx="746.0" cy="217" r="3.5" fill="#818cf8"/>
+<text x="758.0" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Approve / reject queue</text>
+<circle cx="746.0" cy="269" r="3.5" fill="#818cf8"/>
+<text x="758.0" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Hash-chained audit log</text>
+<circle cx="746.0" cy="321" r="3.5" fill="#818cf8"/>
+<text x="758.0" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Escalation path</text>
+<path class="flow" d="M943.0,215 h16" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="960.0" y="84" width="216.0" height="262" rx="14" fill="#0a0f1e" fill-opacity=".55" stroke="#34d399" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="960.0" y="84" width="216.0" height="44" rx="14" fill="#34d399" fill-opacity=".14"/>
+<text x="976.0" y="112" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing=".4">05  SHIP &amp; HAND OFF</text>
+<circle cx="980.0" cy="165" r="3.5" fill="#34d399"/>
+<text x="992.0" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >AWS EC2 + ECS</text>
+<circle cx="980.0" cy="217" r="3.5" fill="#34d399"/>
+<text x="992.0" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >RDS, ElastiCache</text>
+<circle cx="980.0" cy="269" r="3.5" fill="#34d399"/>
+<text x="992.0" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Terraform-provisioned</text>
+<circle cx="980.0" cy="321" r="3.5" fill="#34d399"/>
+<text x="992.0" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#e6edf3" text-anchor="start" >Runbook + tests</text>
+<text x="36" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#94a3b8" text-anchor="start" >Failing the eval gate sends work back to Build; nothing reaches the client unmeasured.</text>
+</svg>
