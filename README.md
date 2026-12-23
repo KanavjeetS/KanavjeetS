@@ -175,11 +175,11 @@ Client code is confidential; I'm happy to walk through the architecture and deci
 
 <!-- recent:start -->
 
+- [Voice AI Agent](https://github.com/KanavjeetS/-Real-Time-Voice-AI-Dashboard-Agent-Platform) · English/Hindi calling agent with barge-in and calibrated escalation · 2026-12-22
 - [Grounded-or-Not](https://github.com/KanavjeetS/Grounded-or-Not) · fail-closed verifier for support-bot answers · 2026-12-22
 - [FDE-project](https://github.com/KanavjeetS/FDE-project) · P2P control tower and enterprise knowledge layer (FDE project) · 2026-12-22
 - [helio-solar-ops](https://github.com/KanavjeetS/helio-solar-ops) · solar inverter fault triage on real plant data · 2026-12-21
 - [AI-Systems-Architect](https://github.com/KanavjeetS/AI-Systems-Architect) · Model Context Protocol servers on the official Python SDK · 2026-12-21
-- [DRISHTI](https://github.com/KanavjeetS/DRISHTI---Disaster-Responsive-Intelligent-Simulator-Tracking-Interface) · YOLO auto-labelling and review tool · 2026-12-21
 
 <!-- recent:end -->
 
