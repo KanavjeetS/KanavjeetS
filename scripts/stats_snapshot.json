@@ -1,19 +1,20 @@
 {
-  "commits": 876,
+  "commits": 901,
   "languages": {
-    "CSS": 47117,
-    "Dockerfile": 8087,
+    "CSS": 55647,
+    "Dockerfile": 10678,
     "Go Template": 1374,
-    "HTML": 41980,
-    "JavaScript": 331741,
+    "HTML": 42394,
+    "JavaScript": 332324,
     "Makefile": 6359,
     "Mako": 616,
+    "PLpgSQL": 8721,
     "PowerShell": 7345,
-    "Python": 2729400,
-    "Shell": 4261,
-    "TypeScript": 1033143
+    "Python": 3574415,
+    "Shell": 4605,
+    "TypeScript": 1187208
   },
-  "prs_merged": 46,
+  "prs_merged": 48,
   "repos": 9,
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
