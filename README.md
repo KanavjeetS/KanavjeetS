@@ -175,7 +175,7 @@ Client code is confidential; I'm happy to walk through the architecture and deci
 
 <!-- recent:start -->
 
-- [ndr-rescue](https://github.com/KanavjeetS/ndr-rescue) · Dellivery NDR Rescue: an agent that saves failed COD deliveries over… · 2026-12-24
+- [ndr-rescue](https://github.com/KanavjeetS/ndr-rescue) · Dellivery NDR Rescue: an agent that saves failed COD deliveries over… · 2026-12-26
 - [Voice AI Agent](https://github.com/KanavjeetS/-Real-Time-Voice-AI-Dashboard-Agent-Platform) · English/Hindi calling agent with barge-in and calibrated escalation · 2026-12-22
 - [Grounded-or-Not](https://github.com/KanavjeetS/Grounded-or-Not) · fail-closed verifier for support-bot answers · 2026-12-22
 - [FDE-project](https://github.com/KanavjeetS/FDE-project) · P2P control tower and enterprise knowledge layer (FDE project) · 2026-12-22
