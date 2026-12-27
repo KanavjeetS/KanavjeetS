@@ -1,10 +1,10 @@
 {
-  "commits": 1154,
+  "commits": 1165,
   "languages": {
-    "CSS": 104406,
+    "CSS": 109310,
     "Dockerfile": 11745,
     "Go Template": 1374,
-    "HTML": 42701,
+    "HTML": 43295,
     "JavaScript": 334471,
     "Makefile": 6359,
     "Mako": 616,
@@ -12,9 +12,9 @@
     "PowerShell": 7345,
     "Python": 3574415,
     "Shell": 4605,
-    "TypeScript": 3391404
+    "TypeScript": 3586812
   },
   "prs_merged": 49,
   "repos": 10,
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
